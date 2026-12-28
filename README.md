@@ -18,4 +18,4 @@ Literature review, together with two teammates.
 These are group differences, not causal effects. No multiple-testing correction was applied. Raw data is not included.
 
 ## Report
-The full report (in Turkish): [PDF](Narsisizm_Sosyal_Medya_Bagimliligi_Projesi.pdf)
+The full report (in Turkish): [PDF](https://github.com/rukiyecalii/narcissism-social-media-addiction/blob/main/Narsisizm_Sosyal_Medya_Bagimliligi_Projesi%20(2).pdf)
